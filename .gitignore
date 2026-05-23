@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# output directories
+*_output/
+output_*/
+
+# OS
+.DS_Store
