@@ -11,3 +11,6 @@ output_*/
 
 # OS
 .DS_Store
+
+# previous implementation, kept locally only
+old/

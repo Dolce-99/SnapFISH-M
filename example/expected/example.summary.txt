@@ -1,0 +1,2 @@
+chr	segments	bins_without_segment	copies	resolution_bp	adjacent_distance	testable_triplets	triplets_passing_distance_filter	candidates	summits	singleton_summits
+6	76	0	2000	30000	244.731	45589	10290	458	122	50
